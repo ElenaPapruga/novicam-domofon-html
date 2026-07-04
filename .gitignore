@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Python virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# Local tooling / agent config
+.claude/
+AGENTS.md
+
+# Editor
+.vscode/
+.idea/

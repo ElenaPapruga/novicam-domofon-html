@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Спецификации — IP-видеодомофоны ACE | Novicam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<script>function toggleSidebar(){document.body.classList.toggle("sidebar-collapsed");try{localStorage.setItem("naviCollapsed",document.body.classList.contains("sidebar-collapsed")?"1":"0")}catch(e){}}try{if(localStorage.getItem("naviCollapsed")==="1")document.body.classList.add("sidebar-collapsed")}catch(e){}</script>
+<div class="toc-backdrop" onclick="toggleSidebar()" aria-hidden="true"></div>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="header-left">
+      <a href="index.html" class="logo"><span class="logo__mark">NOVI</span><span class="logo__mark logo__mark--accent">CAM</span></a>
+      <span class="header-model">IP-видеодомофоны ACE · ACE 10 IP</span>
+    </div>
+    <div class="header-tools">
+      <a class="htool--pdf" href="https://www.novicam.ru/files/support_files/docs/intercom/ace/ACE_10_IP_web_user_manual_v.1.0.pdf" target="_blank" rel="noopener" title="Посмотреть инструкцию (PDF)">
+        <svg class="pdf-badge" width="30" height="16" viewBox="0 0 30 16" aria-hidden="true"><rect width="30" height="16" rx="3" fill="#e30613"/><text x="15" y="12" font-size="9" font-weight="700" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif">PDF</text></svg>
+        <span class="htool-label">Посмотреть инструкцию</span>
+      </a>
+      <button class="htool--sidebar" type="button" onclick="toggleSidebar()" aria-label="Показать или скрыть меню">
+        <svg class="htool__ico" width="16" height="14" viewBox="0 0 16 14" aria-hidden="true"><rect x="0.5" y="0.5" width="15" height="13" rx="1.5" fill="none" stroke="currentColor"/><line x1="5.5" y1="0.5" x2="5.5" y2="13.5" stroke="currentColor"/></svg><span class="htool-label">SIDEBAR</span>
+      </button>
+      <nav class="header-nav" aria-label="Навигация по разделам">
+        <a class="hnav" href="appendices.html"><span class="hnav-arrow">◄</span> <span class="hnav-label">ПРЕД.</span></a>
+        <span class="sep">|</span>
+        <a class="hnav" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><span class="hnav-arrow">▲</span> <span class="hnav-label">НАВЕРХ</span></a>
+        <span class="sep">|</span>
+        <a class="hnav" href="info.html"><span class="hnav-label">СЛЕД.</span> <span class="hnav-arrow">►</span></a>
+      </nav>
+    </div>
+  </div>
+</header>
+<div class="container">
+  <div class="layout">
+    <aside class="toc">
+  <p class="toc__title">Содержание</p>
+  <nav class="toc-tree">
+    <details class="toc-node">
+      <summary><a class="toc-page" href="index.html">Описание</a></summary>
+      <ul class="toc-sub">
+        <li><a href="index.html#sec-1">Меры предосторожности</a></li>
+        <li><a href="index.html#sec-2">ВИДЕОДОМОФОН ACE</a></li>
+        <li><a href="index.html#sec-3">Комплектация</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="ustanovka.html">Установка и подключение</a></summary>
+      <ul class="toc-sub">
+        <li><a href="ustanovka.html#sec-1">ОБЩИЕ РЕКОМЕНДАЦИИ ПО УСТАНОВКЕ</a></li>
+        <li><a href="ustanovka.html#sec-2">УСТАНОВКА ВИДЕОДОМОФОНА</a></li>
+        <li><a href="ustanovka.html#sec-3">СТРУКТУРНЫЕ СХЕМЫ СИСТЕМ</a></li>
+        <li><a href="ustanovka.html#sec-4">СХЕМЫ ПОДКЛЮЧЕНИЯ</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="bystryy-start.html">Быстрый старт</a></summary>
+      <ul class="toc-sub">
+        <li><a href="bystryy-start.html#sec-1">ПОДКЛЮЧЕНИЕ ВЫЗЫВНОЙ ПАНЕЛИ К ВИДЕОДОМОФОНУ</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="web.html">Настройка через WEB-интерфейс</a></summary>
+      <ul class="toc-sub">
+        <li><a href="web.html#sec-1">1.1. ВХОД</a></li>
+        <li><a href="web.html#sec-2">1.2. ОБЩИЕ НАСТРОЙКИ</a></li>
+        <li><a href="web.html#sec-3">1.3. ИНТЕРКОМ</a></li>
+        <li><a href="web.html#sec-4">1.4. ОХРАНА</a></li>
+        <li><a href="web.html#sec-5">1.5. ПРОЧЕЕ</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="graphic.html">Настройка через графический интерфейс</a></summary>
+      <ul class="toc-sub">
+        <li><a href="graphic.html#sec-1">2.1. ОБЩИЕ НАСТРОЙКИ</a></li>
+        <li><a href="graphic.html#sec-2">2.2. ФУНКЦИЯ НЕ БЕСПОКОИТЬ</a></li>
+        <li><a href="graphic.html#sec-3">2.3. ПАНЕЛИ</a></li>
+        <li><a href="graphic.html#sec-4">2.4. ПЕРЕЗАГРУЗКА</a></li>
+        <li><a href="graphic.html#sec-5">2.5. О СИСТЕМЕ</a></li>
+        <li><a href="graphic.html#sec-6">2.6. ПАРАМЕТРЫ</a></li>
+        <li><a href="graphic.html#sec-7">2.7. ДОБАВЛЕНИЕ IP-КАМЕР</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="mobile.html">Мобильное приложение</a></summary>
+      <ul class="toc-sub">
+        <li><a href="mobile.html#sec-1">2.8. НАСТРОЙКА МОБИЛЬНОГО ПРИЛОЖЕНИЯ</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="operations.html">Типовые операции</a></summary>
+      <ul class="toc-sub">
+        <li><a href="operations.html#sec-1">3.1. ИСХОДЯЩИЙ ВЫЗОВ</a></li>
+        <li><a href="operations.html#sec-2">3.2. ВХОДЯЩИЙ ВЫЗОВ</a></li>
+        <li><a href="operations.html#sec-3">3.3. МОНИТОРИНГ ВЫЗЫВНЫХ ПАНЕЛЕЙ</a></li>
+        <li><a href="operations.html#sec-4">3.4. МОНИТОРИНГ ВИДЕОКАМЕР</a></li>
+        <li><a href="operations.html#sec-5">3.5. РЕЖИМ НЕ БЕСПОКОИТЬ</a></li>
+        <li><a href="operations.html#sec-6">3.6. РАБОТА С СООБЩЕНИЯМИ</a></li>
+        <li><a href="operations.html#sec-7">3.7. ЖУРНАЛ ВЫЗОВОВ</a></li>
+        <li><a href="operations.html#sec-8">3.8. ОХРАННЫЕ ФУНКЦИИ</a></li>
+        <li><a href="operations.html#sec-9">3.9. РАБОТА В МОБИЛЬНОМ ПРИЛОЖЕНИИ</a></li>
+      </ul>
+    </details>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="appendices.html">Приложения</a></summary>
+      <ul class="toc-sub">
+        <li><a href="appendices.html#sec-1">1. ПРИМЕРЫ КОНФИГУРАЦИИ СИСТЕМ</a></li>
+        <li><a href="appendices.html#sec-2">2. УТИЛИТА SYSTEM TOOLS</a></li>
+        <li><a href="appendices.html#sec-3">3. ПРОБЛЕМЫ И МЕТОДЫ ИХ УСТРАНЕНИЯ</a></li>
+        <li><a href="appendices.html#sec-4">9. При вызове или в режиме мониторинга имеет место сильный фон/свист</a></li>
+      </ul>
+    </details>
+    <div class="toc-item--leaf"><a class="toc-page active" href="specs.html">Спецификации</a></div>
+    <details class="toc-node">
+      <summary><a class="toc-page" href="info.html">Дополнительная информация и гарантия</a></summary>
+      <ul class="toc-sub">
+        <li><a href="info.html#sec-1">УСЛОВИЯ ГАРАНТИЙНОГО ОБСЛУЖИВАНИЯ</a></li>
+      </ul>
+    </details>
+  </nav>
+</aside>
+    <article class="article">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="index.html">Руководство ACE</a><span class="breadcrumbs__sep">/</span>
+        <span class="breadcrumbs__current">Спецификации</span>
+      </nav>
+      <h1 class="doc-title">Спецификации</h1>
+      
+      <div class='tbl-wrap'><div class='tbl-label'><a href='#tbl-25'>Таблица 25</a> — Спецификации ACE 10 IP</div><table class='ptable' id='tbl-25'><tr class='cat'><th colspan='2'>Модель</th></tr><tr><th class='k'>Артикул</th><td>ACE 10 IP WHITE — 4551 · ACE 10 IP BLACK — 4552</td></tr><tr class='cat'><th colspan='2'>СИСТЕМА</th></tr><tr><th class='k'>Дисплей</th><td>Ёмкостной ЖК TN-TFT 10.1" (1024×600)</td></tr><tr><th class='k'>Система</th><td>Интегрированная ОС Linux (ОЗУ 128 Мб)</td></tr><tr><th class='k'>Мелодии</th><td>12</td></tr><tr><th class='k'>Запись</th><td>Фото (Авто по вызову)</td></tr><tr><th class='k'>Формат сжатия</th><td>Видео: H.264; Аудио: G.711, DTMF:RFC2833; Запись/Воспроизведение: JPG</td></tr><tr><th class='k'>Настройки изображения</th><td>Яркость</td></tr><tr><th class='k'>Микрофон</th><td>Всенаправленный с эхоподавлением</td></tr><tr><th class='k'>Динамик</th><td>С раздельной регулировкой громкостей мелодии и разговора (8 Ом, 1 Вт)</td></tr><tr><th class='k'>Меню</th><td>Локальное графическое, WEB-интерфейс</td></tr><tr><th class='k'>Функция «Не беспокоить»</th><td>По расписанию / Вручную</td></tr><tr><th class='k'>Режим ожидания</th><td>Автопереход через 15 с – 30 мин</td></tr><tr><th class='k'>Управление</th><td>Сенсорный дисплей</td></tr><tr><th class='k'>Количество абонентов</th><td>До 20 пользователей в приложении Smart Life</td></tr><tr class='cat'><th colspan='2'>ИНТЕРФЕЙС</th></tr><tr><th class='k'>Подключение</th><td>RJ-45</td></tr><tr><th class='k'>Управление замком</th><td>Через вызывные панели</td></tr><tr><th class='k'>Поддержка вызывных панелей</th><td>9</td></tr><tr><th class='k'>Поддержка видеокамер</th><td>8</td></tr><tr><th class='k'>Память</th><td>Есть</td></tr><tr><th class='k'>Поддержка доп. домофонов</th><td>9</td></tr><tr><th class='k'>Интерком между домофонами</th><td>Адресный</td></tr><tr><th class='k'>Поддержка мобильных устройств</th><td>Android, iOS</td></tr><tr><th class='k'>RS-485</th><td>1</td></tr><tr><th class='k'>Тревожные входы</th><td>8 (Н.Р./Н.З./Звонок)</td></tr><tr class='cat'><th colspan='2'>СОВМЕСТИМОСТЬ</th></tr><tr><th class='k'>Вызывные панели</th><td>Novicam™ STRICT, FORWARD</td></tr><tr><th class='k'>Видеодомофоны</th><td>Novicam™ IMPULSE, ACE</td></tr><tr><th class='k'>Видеокамеры</th><td>Любая IP с разрешением до 2 Мп (1920×1080) и поддержкой RTSP</td></tr><tr class='cat'><th colspan='2'>СЕТЬ</th></tr><tr><th class='k'>Проводной интерфейс</th><td>RJ-45 10M/100M Adaptive Ethernet Interface</td></tr><tr><th class='k'>Протоколы</th><td>SIP 2.0, DTMF, UDP, TCP, RTP, RTSP, NTP, DNS, HTTP, DHCP, IPV4, ARP, ICMP</td></tr><tr><th class='k'>WEB-интерфейс</th><td>Есть</td></tr><tr><th class='k'>Программное обеспечение</th><td>Smart Life, Tuya Smart</td></tr><tr class='cat'><th colspan='2'>ФИЗИЧЕСКИЕ ПАРАМЕТРЫ</th></tr><tr><th class='k'>Материал</th><td>Пластик, Акрил</td></tr><tr><th class='k'>Цвет</th><td>Белый (WHITE) / Чёрный (BLACK)</td></tr><tr><th class='k'>Монтаж</th><td>Накладной</td></tr><tr><th class='k'>Дальность передачи сигнала</th><td>До 100 м (без использования доп. оборудования)</td></tr><tr><th class='k'>Относительная влажность</th><td>&lt;90%</td></tr><tr><th class='k'>Температурный режим</th><td>−10 °C…+55 °C</td></tr><tr><th class='k'>Размер (Ш×В×Г)</th><td>195×130×14.5 мм</td></tr><tr><th class='k'>Питание</th><td>PoE IEEE 802.3af / DC 12 В, 2 А, 24 Вт</td></tr><tr><th class='k'>Выходное напряжение</th><td>DC 12 В, 0.1 А, 1.2 Вт</td></tr></table></div>
+      <div class="pager"><a class="pager__prev" href="appendices.html">← Приложения</a><a class="pager__next" href="info.html">Дополнительная информация и гарантия →</a></div>
+    </article>
+  </div>
+</div>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span class="logo logo--footer"><span class="logo__mark">NOVI</span><span class="logo__mark logo__mark--accent">CAM</span></span>
+    <p class="footer-note">© Novicam. Руководство по установке и настройке IP-видеодомофонов ACE · v.1.0</p>
+  </div>
+</footer>
+</body>
+</html>
